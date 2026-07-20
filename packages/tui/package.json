@@ -32,7 +32,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@opentui/core": "^0.2.8"
+    "@opentui/core": "^0.4.5"
   },
   "devDependencies": {
     "@types/node": "^25.7.0",
