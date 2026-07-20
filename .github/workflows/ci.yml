@@ -17,10 +17,10 @@ jobs:
       contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "24"
           package-manager-cache: false
@@ -52,7 +52,7 @@ jobs:
           find "$ARTIFACT_DIR" -maxdepth 1 -type f -name "*.tgz" -print
 
       - name: Upload npm packages
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: ingraft-npm-packages
           path: ${{ github.workspace }}/artifacts/npm-packages/*.tgz
@@ -75,16 +75,16 @@ jobs:
           - windows-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "24"
           package-manager-cache: false
 
       - name: Download npm packages
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@v8
         with:
           name: ingraft-npm-packages
           path: .artifacts
