@@ -41,22 +41,22 @@
   },
   "dependencies": {
     "@astrojs/react": "^5.0.4",
-    "@astrojs/starlight": "^0.39.2",
+    "@astrojs/starlight": "^0.41.7",
     "@effect/platform-bun": "4.0.0-beta.66",
     "@effect/platform-node": "4.0.0-beta.66",
-    "@paper-design/shaders-react": "^0.0.76",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
+    "@paper-design/shaders-react": "^0.0.78",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
     "alchemy": "2.0.0-beta.38",
     "astro": "^6.3.1",
     "effect": "4.0.0-beta.66",
     "libsodium-wrappers": "^0.8.4",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "sharp": "^0.34.5"
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "sharp": "^0.35.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9"
+    "@astrojs/check": "^0.9.10"
   },
   "portless": {
     "name": "ingraft",

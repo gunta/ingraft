@@ -69,10 +69,10 @@
     "@types/node": "^25.7.0",
     "bun-types": "^1.3.14",
     "hyperfine": "npm:hyperfine-bin@^1.0.6",
-    "oxfmt": "^0.49.0",
-    "oxlint": "^1.64.0",
-    "portless": "^0.13.0",
-    "turbo": "^2.9.12",
+    "oxfmt": "^0.62.0",
+    "oxlint": "^1.77.0",
+    "portless": "^0.15.5",
+    "turbo": "^2.10.8",
     "typescript": "^6.0.3"
   },
   "packageManager": "bun@1.3.14"
